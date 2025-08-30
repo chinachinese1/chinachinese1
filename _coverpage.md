@@ -2,13 +2,13 @@
 <img width="160px" style="border-radius:50%" bor
 src="xyzyl.png">
 
-# fishyflicks <small>1.0</small>
+# fishyflicks服务器<small>1.21.5</small>
 
-> 一条想开服务器的鱼。
+> <font color='orange'>一条想开服务器的鱼。</font>
 
 - 简单、轻便，神优化
 - 无需杂七杂八的模组
-- 即可游玩！
+- 超多生物群系！
 
 [GitHub](https://chinachinese1.github.io/)
-[Get Started](?id=ℹ%ef%b8%8f-服务器信息-amp-快速入门)
+[开始！](?id=欢迎来到-fishyflicks-我的世界服务器！)

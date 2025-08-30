@@ -7,7 +7,7 @@
 ## <font color='red'>ℹ️ 服务器信息 & 快速入门</font>
 
 *   **<font color='orange'>服务器版本:</font>** Java版 1.21.5
-*   **<font color='red'>服务器IP:</font>** <font color='red'>`svip1.minekuai.com:20380`</font>
+*   **<font color='red'>服务器IP:</font>** <font color='red'>`play.fishyflicks.ggff.net`</font>
 *   **<font color='orange'>官网/论坛:</font>** `https://chinachinese1.github.io/`
 *   **<font color='orange'>QQ群:</font>** `912810425` **<font color='white'>(其实还有个659195042哦(≧∇≦)ﾉ)</font>**
 *   **<font color='orange'>核心玩法:</font>** 生存、建筑、冒险、插件

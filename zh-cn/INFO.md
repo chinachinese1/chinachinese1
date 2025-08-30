@@ -7,7 +7,7 @@
 ## <span style="color: #e74c3c;">ℹ️ 服务器信息 & 快速入门</span>
 
 *   **<span style="color: #e67e22;">服务器版本:</span>** Java版 1.21.5
-*   **服务器IP:** `svip1.minekuai.com:20380`
+*   **服务器IP:** `play.fishyflicks.ggff.net`
 *   **<span style="color: #e67e22;">官网/论坛:</span>** `https://chinachinese1.github.io/`
 *   **<span style="color: #e67e22;">QQ群:</span>** `912810425` <span style="color: #7f8c8d;">(其实还有个659195042哦(≧∇≦)ﾉ)</span>
 *   **<span style="color: #e67e22;">核心玩法:</span>** 生存、建筑、冒险、插件
